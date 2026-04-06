@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años | Invitación Digital</title>
+    <meta name="description" content="Acompañame a celebrar mis 15 años. Una noche mágica llena de sueños.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <h2 class="sub-title">Mis XV Años</h2>
+            <h1 class="main-title">María Victoria</h1>
+            <p class="hero-date">15 de Abril, 2026</p>
+            <a href="#confirmacion" class="btn btn-primary">Confirmar Asistencia</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-down">Faltan tan solo...</h2>
+            <div id="countdown" class="countdown-grid" data-aos="zoom-in">
+                <div class="countdown-item"><span id="days">00</span><label>Días</label></div>
+                <div class="countdown-item"><span id="hours">00</span><label>Horas</label></div>
+                <div class="countdown-item"><span id="minutes">00</span><label>Minutos</label></div>
+                <div class="countdown-item"><span id="seconds">00</span><label>Segundos</label></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Info (Ubicación) -->
+    <section class="event-info" id="ubicacion">
+        <div class="container grid-2">
+            <div class="info-card" data-aos="fade-right">
+                <i data-lucide="church" class="icon-gold"></i>
+                <h3>La Ceremonia</h3>
+                <p><strong>Catedral de Asunción</strong></p>
+                <p>19:00 Horas</p>
+                <a href="https://maps.app.goo.gl/AsuncionExample" target="_blank" class="btn btn-secondary">Ver Mapa</a>
+            </div>
+            <div class="info-card" data-aos="fade-left" data-delay="200">
+                <i data-lucide="party-popper" class="icon-gold"></i>
+                <h3>La Fiesta</h3>
+                <p><strong>Salón de Eventos Pérez</strong></p>
+                <p>21:00 Horas</p>
+                <a href="https://maps.app.goo.gl/PartyExample" target="_blank" class="btn btn-secondary">Ver Mapa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tenida Section (Dress Code) -->
+    <section class="dress-code" data-aos="fade-up">
+        <div class="container info-card dark-card">
+            <i data-lucide="shirt" class="icon-gold"></i>
+            <h2>Tenida</h2>
+            <p class="dress-label">Gala / De Etiqueta</p>
+            <p class="dress-desc">Los hombres de traje oscuro y las mujeres de vestido largo.</p>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title white-text" data-aos="fade-up">Mi sesión</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/quinceanera_hero.png" alt="Quinceañera Photo 1">
+                </div>
+                <!-- Simulating more photos or dynamic grid -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/quinceanera_hero.png" alt="Quinceañera Photo 2" style="filter: brightness(0.8) sepia(0.2);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmación (RSVP) -->
+    <section class="rsvp" id="confirmacion">
+        <div class="container info-card" data-aos="zoom-out">
+            <i data-lucide="mail-check" class="icon-gold"></i>
+            <h2>Confirmación</h2>
+            <p>Por favor, confirmá tu asistencia antes del 1 de Abril.</p>
+            <form id="rsvp-form" class="rsvp-form">
+                <input type="text" name="name" placeholder="Tu nombre y apellido" required>
+                <select name="attendance" required>
+                    <option value="" disabled selected>¿Asistirás?</option>
+                    <option value="si">¡Sí, estaré ahí!</option>
+                    <option value="no">No podré asistir</option>
+                </select>
+                <textarea name="dietary" placeholder="¿Alguna restricción alimentaria o mensaje?"></textarea>
+                <button type="submit" class="btn btn-primary">Confirmar por WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Regalos -->
+    <section class="gifts">
+        <div class="container info-card glass-card" data-aos="fade-up">
+            <i data-lucide="gift" class="icon-gold"></i>
+            <h2>Mis Regalos</h2>
+            <p>El mejor regalo es tu presencia, pero si deseás obsequiarme algo, contaremos con <strong>Lluvia de Sobres</strong> en el ingreso al salón.</p>
+        </div>
+    </section>
+
+    <!-- Sugerencia Música -->
+    <section class="music">
+        <div class="container info-card dark-card" data-aos="fade-right">
+            <i data-lucide="music" class="icon-gold"></i>
+            <h3>Sugerí una Canción</h3>
+            <p>¿Qué música no puede faltar en la fiesta?</p>
+            <div class="music-input-group">
+                <input type="text" id="song-input" placeholder="Nombre de la canción / Artista">
+                <button onclick="alert('¡Gracias! La tendré en cuenta.'); document.getElementById('song-input').value='';" class="btn btn-minimal">Enviar</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Hecho con ❤️ por VOCCEL Studio</p>
+        <p class="copyright">&copy; 2026 María Victoria. Asunción, Paraguay.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        // Init Lucide
+        lucide.createIcons();
+        // Init AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
